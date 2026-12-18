@@ -1,0 +1,6 @@
+{
+  "summary":  "Comprehensive implementation plan for the Xiaomi Downloads Recovery & URL Extractor Android app (dark-only Arabic RTL Material 3 UI, Shizuku/Root/Manual DB import access to com.android.providers.downloads.ui, 3-concurrent queued re-downloader, and separate .txt URL export for existing vs. missing files).",
+  "updatedAt":  "2026-12-18T05:58:27.025615382Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
