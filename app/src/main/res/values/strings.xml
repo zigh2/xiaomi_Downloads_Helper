@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مسترد التنزيلات</string>
+    <string name="app_subtitle">فحص واستعادة تنزيلات شاومي</string>
+    <string name="xiaomi_package_name">com.android.providers.downloads.ui</string>
+
+    <string name="tab_scanner">الفحص والملفات</string>
+    <string name="tab_queue">طابور التنزيل</string>
+    <string name="tab_export">استخراج الروابط</string>
+
+    <string name="cd_app_logo">شعار مسترد التنزيلات</string>
+    <string name="cd_scan_action">بدء فحص تنزيلات شاومي</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_redownload_item">إعادة تنزيل الملف</string>
+    <string name="cd_copy_url">نسخ الرابط</string>
+    <string name="cd_pause_task">إيقاف مؤقت</string>
+    <string name="cd_resume_task">استئناف</string>
+    <string name="cd_retry_task">إعادة المحاولة</string>
+    <string name="cd_cancel_task">إلغاء من الطابور</string>
+    <string name="cd_open_file_details">عرض تفاصيل الملف</string>
+
+    <string name="notification_channel_name">طابور إعادة التنزيل</string>
+    <string name="notification_channel_desc">يعرض تقدم إعادة تنزيل الملفات المحذوفة بحد أقصى 3 تنزيلات متزامنة</string>
+    <string name="notification_title_running">جاري إعادة تنزيل الملفات (%1$d نشط • %2$d بالانتظار)</string>
+    <string name="notification_title_paused">طابور التنزيل متوقف مؤقتاً</string>
+</resources>

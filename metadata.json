@@ -1,0 +1,6 @@
+{
+  "name": "مسترد التنزيلات",
+  "description": "فحص سجل تنزيلات شاومي (com.android.providers.downloads.ui)، وإعادة تنزيل الملفات المحذوفة بطابور متتالي، واستخراج الروابط المصنفة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
